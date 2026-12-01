@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 450" fill="none" role="img" aria-labelledby="title"><title id="title">Par de meias esportivas personalizadas Socks Lab</title><ellipse cx="277" cy="405" rx="166" ry="16" fill="#bf5948" opacity=".08"/><g transform="translate(202 25) rotate(18 160 180) scale(.95)">
+<defs>
+  <linearGradient id="hero-coral-body" x1="0" x2="1">
+    <stop offset="0" stop-color="#ff9b87"/><stop offset=".32" stop-color="#f36a55"/><stop offset=".72" stop-color="#f36a55"/><stop offset="1" stop-color="#112136" stop-opacity=".19"/>
+  </linearGradient>
+  <linearGradient id="hero-coral-cuff" x1="0" x2="1"><stop stop-color="#fff7ed"/><stop offset=".62" stop-color="#fff7ed"/><stop offset="1" stop-color="#152036" stop-opacity=".26"/></linearGradient>
+  <linearGradient id="hero-coral-shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white" stop-opacity=".5"/><stop offset=".55" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="#142237" stop-opacity=".12"/></linearGradient>
+  <pattern id="hero-coral-knit" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M.6 1.2 2.5 2.8 4.4 1.2M.6 3.5 2.5 5.1 4.4 3.5" fill="none" stroke="#1b2737" stroke-opacity=".075" stroke-width=".65"/></pattern>
+  <pattern id="hero-coral-rib" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M1 0v6M3 0v6" stroke="#142237" stroke-opacity=".11" stroke-width=".8"/><path d="M4 0v6" stroke="white" stroke-opacity=".24"/></pattern>
+  <clipPath id="hero-coral-clip"><path d="M158 28Q200 19 244 28L244 208Q244 232 229 248L139 321Q106 348 75 329Q43 311 55 288Q61 276 80 268L144 233Q157 226 157 209Z"/></clipPath>
+  <filter id="hero-coral-shadow" x="-60%" y="-30%" width="220%" height="180%"><feDropShadow dx="6" dy="13" stdDeviation="9" flood-color="#283244" flood-opacity=".14"/></filter>
+</defs>
+<g filter="url(#hero-coral-shadow)">
+  <path d="M158 28Q200 19 244 28L244 208Q244 232 229 248L139 321Q106 348 75 329Q43 311 55 288Q61 276 80 268L144 233Q157 226 157 209Z" fill="url(#hero-coral-body)"/>
+  <g clip-path="url(#hero-coral-clip)">
+    <path d="M150 20H250V79Q198 72 150 79Z" fill="url(#hero-coral-cuff)"/>
+    <path d="M150 20H250V79Q198 72 150 79Z" fill="url(#hero-coral-rib)"/>
+    <path d="M150 72Q198 65 250 72" fill="none" stroke="#f36a55" stroke-width="3" opacity=".75"/>
+    <path d="M147 94Q199 86 252 94M147 103Q199 95 252 103" fill="none" stroke="#fff7ed" stroke-width="4"/>
+    <path d="m235 203 12-9 22 47-35 28-14-19q17-20 15-47Z" fill="#fff7ed" opacity=".92"/>
+    <path d="m49 279 33-15q-7 13 2 26t30 25l-26 29-44-22Z" fill="#fff7ed"/>
+    <path d="m92 325 129-100" stroke="#fff7ed" stroke-width="3" opacity=".4" fill="none"/>
+    <path d="M152 195h13v-12h12v-12h12v12h12v-12h12v12h13v12h22v12h-34v-12h-12v12h-13v-12h-12v12h-12v12h-13Z" fill="#fff7ed" opacity=".9"/>
+    <text x="201" y="133" text-anchor="middle" fill="#fff7ed" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="900" letter-spacing="1.2">SOCKS LAB</text>
+    <text x="201" y="147" text-anchor="middle" fill="#fff7ed" font-family="Arial,Helvetica,sans-serif" font-size="6" font-weight="700" letter-spacing="2.6">SOCKS LAB</text>
+    <rect x="43" y="22" width="217" height="325" fill="url(#hero-coral-knit)"/>
+    <path d="M158 28Q200 19 244 28L244 208Q244 232 229 248L139 321Q106 348 75 329Q43 311 55 288Q61 276 80 268L144 233Q157 226 157 209Z" fill="url(#hero-coral-shade)"/>
+    <path d="M166 82v123q0 22-17 34L85 273" fill="none" stroke="white" stroke-opacity=".45" stroke-width="2"/>
+    <path d="M111 326q17-4 33-18l82-66q12-15 12-32V84" fill="none" stroke="#142237" stroke-opacity=".07" stroke-width="2"/>
+    <path d="M158 28q42 8 86 0" fill="none" stroke="#142237" stroke-opacity=".18" stroke-width="3"/>
+  </g>
+</g></g><g transform="translate(42 4) rotate(-12 175 180) scale(1.08)">
+<defs>
+  <linearGradient id="hero-white-body" x1="0" x2="1">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".32" stop-color="#faf9f3"/><stop offset=".72" stop-color="#faf9f3"/><stop offset="1" stop-color="#112136" stop-opacity=".19"/>
+  </linearGradient>
+  <linearGradient id="hero-white-cuff" x1="0" x2="1"><stop stop-color="#ed644e"/><stop offset=".62" stop-color="#ed644e"/><stop offset="1" stop-color="#152036" stop-opacity=".26"/></linearGradient>
+  <linearGradient id="hero-white-shade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white" stop-opacity=".5"/><stop offset=".55" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="#142237" stop-opacity=".12"/></linearGradient>
+  <pattern id="hero-white-knit" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M.6 1.2 2.5 2.8 4.4 1.2M.6 3.5 2.5 5.1 4.4 3.5" fill="none" stroke="#1b2737" stroke-opacity=".075" stroke-width=".65"/></pattern>
+  <pattern id="hero-white-rib" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M1 0v6M3 0v6" stroke="#142237" stroke-opacity=".11" stroke-width=".8"/><path d="M4 0v6" stroke="white" stroke-opacity=".24"/></pattern>
+  <clipPath id="hero-white-clip"><path d="M158 28Q200 19 244 28L244 208Q244 232 229 248L139 321Q106 348 75 329Q43 311 55 288Q61 276 80 268L144 233Q157 226 157 209Z"/></clipPath>
+  <filter id="hero-white-shadow" x="-60%" y="-30%" width="220%" height="180%"><feDropShadow dx="6" dy="13" stdDeviation="9" flood-color="#283244" flood-opacity=".14"/></filter>
+</defs>
+<g filter="url(#hero-white-shadow)">
+  <path d="M158 28Q200 19 244 28L244 208Q244 232 229 248L139 321Q106 348 75 329Q43 311 55 288Q61 276 80 268L144 233Q157 226 157 209Z" fill="url(#hero-white-body)"/>
+  <g clip-path="url(#hero-white-clip)">
+    <path d="M150 20H250V79Q198 72 150 79Z" fill="url(#hero-white-cuff)"/>
+    <path d="M150 20H250V79Q198 72 150 79Z" fill="url(#hero-white-rib)"/>
+    <path d="M150 72Q198 65 250 72" fill="none" stroke="#faf9f3" stroke-width="3" opacity=".75"/>
+    <path d="M147 94Q199 86 252 94M147 103Q199 95 252 103" fill="none" stroke="#ed644e" stroke-width="4"/>
+    <path d="m235 203 12-9 22 47-35 28-14-19q17-20 15-47Z" fill="#ed644e" opacity=".92"/>
+    <path d="m49 279 33-15q-7 13 2 26t30 25l-26 29-44-22Z" fill="#ed644e"/>
+    <path d="m92 325 129-100" stroke="#ed644e" stroke-width="3" opacity=".4" fill="none"/>
+    <path d="M152 195h13v-12h12v-12h12v12h12v-12h12v12h13v12h22v12h-34v-12h-12v12h-13v-12h-12v12h-12v12h-13Z" fill="#ed644e" opacity=".9"/>
+    <text x="201" y="133" text-anchor="middle" fill="#ed644e" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="900" letter-spacing="1.2">RUN CLUB</text>
+    <text x="201" y="147" text-anchor="middle" fill="#ed644e" font-family="Arial,Helvetica,sans-serif" font-size="6" font-weight="700" letter-spacing="2.6">SOCKS LAB</text>
+    <rect x="43" y="22" width="217" height="325" fill="url(#hero-white-knit)"/>
+    <path d="M158 28Q200 19 244 28L244 208Q244 232 229 248L139 321Q106 348 75 329Q43 311 55 288Q61 276 80 268L144 233Q157 226 157 209Z" fill="url(#hero-white-shade)"/>
+    <path d="M166 82v123q0 22-17 34L85 273" fill="none" stroke="white" stroke-opacity=".45" stroke-width="2"/>
+    <path d="M111 326q17-4 33-18l82-66q12-15 12-32V84" fill="none" stroke="#142237" stroke-opacity=".07" stroke-width="2"/>
+    <path d="M158 28q42 8 86 0" fill="none" stroke="#142237" stroke-opacity=".18" stroke-width="3"/>
+  </g>
+</g></g></svg>
+
